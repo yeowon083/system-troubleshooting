@@ -325,18 +325,11 @@ export MULTI_THREAD_ENABLE=false
 
 각 기술 리포트는 GitHub Issue 형식으로 작성하였습니다.
 
-| Report | Link |
-|---|---|
-| OOM | [01-oom.md](system-troubleshooting/reports/01-oom.md) |
-| CPU | [02-cpu.md](system-troubleshooting/reports/02-cpu.md) |
-| Deadlock | [03-deadlock.md](system-troubleshooting/reports/03-deadlock.md) |
-
-각 리포트는 다음 항목으로 구성되어 있습니다.
-
-- Description
-- Evidence & Logs
-- Root Cause Analysis
-- Workaround & Verification
+| Report | Markdown Report | GitHub Issue |
+|---|---|---|
+| OOM | [01-oom.md](system-troubleshooting/reports/01-oom.md) | [Issue #1](https://github.com/yeowon083/system-troubleshooting/issues/1) |
+| CPU | [02-cpu.md](system-troubleshooting/reports/02-cpu.md) | [Issue #2](https://github.com/yeowon083/system-troubleshooting/issues/2) |
+| Deadlock | [03-deadlock.md](system-troubleshooting/reports/03-deadlock.md) | [Issue #3](https://github.com/yeowon083/system-troubleshooting/issues/3) |
 
 ## 9. Evidence
 
