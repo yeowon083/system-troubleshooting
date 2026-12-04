@@ -1,0 +1,5 @@
+    PID     TID STAT %CPU WCHAN                            COMMAND
+   9661    9661 S+    0.2 do_wait                          agent-leak-app
+   9663    9663 SNl+  0.1 futex_wait                       agent-leak-app
+   9663    9686 SNl+  1.2 do_select                        agent-leak-app
+   9663    9687 SNl+  0.2 do_select                        agent-leak-app

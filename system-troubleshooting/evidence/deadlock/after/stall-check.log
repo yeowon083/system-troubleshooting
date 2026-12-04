@@ -1,0 +1,70 @@
+2026-12-04 16:45:40
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   9661    2219  0.1  0.0  2180 S+         01:03 agent-leak-app
+   9663    9661  1.4  3.2 528796 SNl+      01:02 agent-leak-app
+    PID     TID STAT %CPU WCHAN                            COMMAND
+   9661    9661 S+    0.1 do_wait                          agent-leak-app
+   9663    9663 SNl+  0.0 futex_wait                       agent-leak-app
+   9663    9686 SNl+  1.1 do_select                        agent-leak-app
+   9663    9687 SNl+  0.2 do_select                        agent-leak-app
+========================================
+2026-12-04 16:45:45
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   9661    2219  0.1  0.0  2180 S+         01:08 agent-leak-app
+   9663    9661  1.3  0.1 16844 SNl+       01:07 agent-leak-app
+    PID     TID STAT %CPU WCHAN                            COMMAND
+   9661    9661 S+    0.1 do_wait                          agent-leak-app
+   9663    9663 SNl+  0.0 futex_wait                       agent-leak-app
+   9663    9686 SNl+  1.0 do_select                        agent-leak-app
+   9663    9687 SNl+  0.2 do_select                        agent-leak-app
+========================================
+2026-12-04 16:45:50
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   9661    2219  0.1  0.0  2180 S+         01:13 agent-leak-app
+   9663    9661  1.3  0.4 68036 SNl+       01:12 agent-leak-app
+    PID     TID STAT %CPU WCHAN                            COMMAND
+   9661    9661 S+    0.1 do_wait                          agent-leak-app
+   9663    9663 SNl+  0.0 futex_wait                       agent-leak-app
+   9663    9686 SNl+  1.0 do_select                        agent-leak-app
+   9663    9687 SNl+  0.2 do_select                        agent-leak-app
+========================================
+2026-12-04 16:45:55
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   9661    2219  0.1  0.0  2180 S+         01:18 agent-leak-app
+   9663    9661  1.2  0.5 93652 SNl+       01:17 agent-leak-app
+    PID     TID STAT %CPU WCHAN                            COMMAND
+   9661    9661 S+    0.1 do_wait                          agent-leak-app
+   9663    9663 SNl+  0.0 futex_wait                       agent-leak-app
+   9663    9686 SNl+  0.9 do_select                        agent-leak-app
+   9663    9687 SNl+  0.2 do_select                        agent-leak-app
+========================================
+2026-12-04 16:46:00
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   9661    2219  0.1  0.0  2180 S+         01:23 agent-leak-app
+   9663    9661  1.2  0.8 144856 SNl+      01:22 agent-leak-app
+    PID     TID STAT %CPU WCHAN                            COMMAND
+   9661    9661 S+    0.1 do_wait                          agent-leak-app
+   9663    9663 SNl+  0.0 futex_wait                       agent-leak-app
+   9663    9686 SNl+  0.9 do_select                        agent-leak-app
+   9663    9687 SNl+  0.2 do_select                        agent-leak-app
+========================================
+2026-12-04 16:46:05
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   9661    2219  0.1  0.0  2076 S+         01:28 agent-leak-app
+   9663    9661  1.2  1.1 192272 SNl+      01:27 agent-leak-app
+    PID     TID STAT %CPU WCHAN                            COMMAND
+   9661    9661 S+    0.1 do_wait                          agent-leak-app
+   9663    9663 SNl+  0.0 futex_wait                       agent-leak-app
+   9663    9686 SNl+  0.9 do_select                        agent-leak-app
+   9663    9687 SNl+  0.2 do_select                        agent-leak-app
+========================================
+2026-12-04 16:46:10
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   9661    2219  0.1  0.0  2076 S+         01:33 agent-leak-app
+   9663    9661  1.2  1.3 218272 SNl+      01:33 agent-leak-app
+    PID     TID STAT %CPU WCHAN                            COMMAND
+   9661    9661 S+    0.1 do_wait                          agent-leak-app
+   9663    9663 SNl+  0.0 futex_wait                       agent-leak-app
+   9663    9686 SNl+  0.9 do_select                        agent-leak-app
+   9663    9687 SNl+  0.2 do_select                        agent-leak-app
+========================================
