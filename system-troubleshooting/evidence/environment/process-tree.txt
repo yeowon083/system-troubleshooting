@@ -1,0 +1,649 @@
+2026-12-04 15:31:57
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2408 Ss+  bash
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2360 S+    \_ bash
+   3399    3396 agent     0.0  0.0  4164 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:31:58
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2408 Ss+  bash
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2360 S+    \_ bash
+   3402    3396 agent     0.0  0.0  4036 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:31:59
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2408 Ss+  bash
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2360 S+    \_ bash
+   3405    3396 agent     0.0  0.0  4084 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:00
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2408 Ss+  bash
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2360 S+    \_ bash
+   3408    3396 agent     0.0  0.0  4092 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:01
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2408 Ss+  bash
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2360 S+    \_ bash
+   3411    3396 agent     0.0  0.0  4092 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:02
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2408 Ss+  bash
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2360 S+    \_ bash
+   3414    3396 agent     0.0  0.0  4040 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:03
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2408 Ss+  bash
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2360 S+    \_ bash
+   3417    3396 agent     0.0  0.0  4092 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:04
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2408 Ss+  bash
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2360 S+    \_ bash
+   3420    3396 agent     0.0  0.0  4076 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:05
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2408 Ss+  bash
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2360 S+    \_ bash
+   3423    3396 agent     0.0  0.0  4048 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:06
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2408 Ss+  bash
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2360 S+    \_ bash
+   3426    3396 agent     0.0  0.0  4132 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:07
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2408 Ss+  bash
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2360 S+    \_ bash
+   3429    3396 agent     0.0  0.0  4108 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:08
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2444 Ss+  bash
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2360 S+    \_ bash
+   3432    3396 agent     0.0  0.0  4108 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:09
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2584 Ss+  bash
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2360 S+    \_ bash
+   3435    3396 agent     0.0  0.0  4116 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:10
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2584 Ss+  bash
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2360 S+    \_ bash
+   3438    3396 agent     0.0  0.0  4176 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:11
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2584 Ss+  bash
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2360 S+    \_ bash
+   3441    3396 agent     0.0  0.0  4068 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:12
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2584 Ss+  bash
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2360 S+    \_ bash
+   3444    3396 agent     0.0  0.0  4060 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:13
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2584 Ss   bash
+   3446    2219 agent    71.4  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     100  0.0 12744 R+        \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2360 S+    \_ bash
+   3449    3396 agent     0.0  0.0  4128 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:14
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2584 Ss   bash
+   3446    2219 agent     8.7  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     4.8  0.1 18260 SN+       \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2376 S+    \_ bash
+   3452    3396 agent     0.0  0.0  4084 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:15
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2584 Ss   bash
+   3446    2219 agent     4.6  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     2.4  0.1 18260 SN+       \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2376 S+    \_ bash
+   3455    3396 agent     0.0  0.0  4112 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:16
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2584 Ss   bash
+   3446    2219 agent     3.1  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     2.6  0.2 43864 SN+       \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2376 S+    \_ bash
+   3458    3396 agent     0.0  0.0  4112 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:17
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2584 Ss   bash
+   3446    2219 agent     2.3  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     1.9  0.2 43864 SN+       \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2376 S+    \_ bash
+   3461    3396 agent     0.0  0.0  4104 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:18
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2584 Ss   bash
+   3446    2219 agent     1.9  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     1.5  0.2 43864 SN+       \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2376 S+    \_ bash
+   3464    3396 agent     0.0  0.0  4140 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:19
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2584 Ss   bash
+   3446    2219 agent     1.6  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     1.9  0.4 69468 SN+       \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2376 S+    \_ bash
+   3467    3396 agent     0.0  0.0  4212 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:20
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2584 Ss   bash
+   3446    2219 agent     1.3  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     1.6  0.4 69468 SN+       \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2376 S+    \_ bash
+   3470    3396 agent     0.0  0.0  4052 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:21
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2584 Ss   bash
+   3446    2219 agent     1.2  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     1.4  0.4 69468 SN+       \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2376 S+    \_ bash
+   3473    3396 agent     0.0  0.0  4204 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:22
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2584 Ss   bash
+   3446    2219 agent     1.0  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     1.7  0.5 95072 SN+       \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2376 S+    \_ bash
+   3476    3396 agent     0.0  0.0  4212 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:23
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2584 Ss   bash
+   3446    2219 agent     0.9  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     1.5  0.5 95072 SN+       \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2376 S+    \_ bash
+   3479    3396 agent     0.0  0.0  4092 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:24
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2584 Ss   bash
+   3446    2219 agent     0.8  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     1.4  0.5 95072 SN+       \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2376 S+    \_ bash
+   3482    3396 agent     0.0  0.0  4184 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:25
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2584 Ss   bash
+   3446    2219 agent     0.8  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     1.6  0.7 120676 SN+      \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2376 S+    \_ bash
+   3485    3396 agent     0.0  0.0  4136 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:26
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2584 Ss   bash
+   3446    2219 agent     0.7  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     1.5  0.7 120676 SN+      \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2376 S+    \_ bash
+   3488    3396 agent     0.0  0.0  4128 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:27
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2584 Ss   bash
+   3446    2219 agent     0.7  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     1.4  0.7 120676 SN+      \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2376 S+    \_ bash
+   3491    3396 agent     0.0  0.0  4124 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:28
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2584 Ss   bash
+   3446    2219 agent     0.6  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     1.5  0.8 146280 SN+      \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2376 S+    \_ bash
+   3494    3396 agent     0.0  0.0  4088 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:29
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2584 Ss   bash
+   3446    2219 agent     0.6  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     1.4  0.8 146280 SN+      \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2376 S+    \_ bash
+   3497    3396 agent     0.0  0.0  4116 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:30
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2584 Ss   bash
+   3446    2219 agent     0.5  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     1.3  0.8 146280 SN+      \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2376 S+    \_ bash
+   3500    3396 agent     0.0  0.0  4196 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:31
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2584 Ss   bash
+   3446    2219 agent     0.5  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     1.4  1.0 171884 SN+      \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2376 S+    \_ bash
+   3503    3396 agent     0.0  0.0  4132 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:32
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2584 Ss   bash
+   3446    2219 agent     0.5  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     1.4  1.0 171884 SN+      \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2376 S+    \_ bash
+   3506    3396 agent     0.0  0.0  4168 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:33
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2584 Ss   bash
+   3446    2219 agent     0.4  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     1.3  1.0 171884 SN+      \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2376 S+    \_ bash
+   3509    3396 agent     0.0  0.0  4084 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:34
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2584 Ss   bash
+   3446    2219 agent     0.4  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     1.4  1.2 197488 SN+      \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2292 Ss   bash
+   3396    2211 agent     0.0  0.0  2392 S+    \_ bash
+   3512    3396 agent     0.0  0.0  4044 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:35
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2580 Ss   bash
+   3446    2219 agent     0.4  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     1.3  1.2 197488 SN+      \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2288 Ss   bash
+   3396    2211 agent     0.0  0.0  2392 S+    \_ bash
+   3515    3396 agent     0.0  0.0  4100 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:36
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2580 Ss   bash
+   3446    2219 agent     0.4  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     1.3  1.2 197488 SN+      \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2288 Ss   bash
+   3396    2211 agent     0.0  0.0  2392 S+    \_ bash
+   3518    3396 agent     0.0  0.0  4132 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:37
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2580 Ss   bash
+   3446    2219 agent     0.4  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     1.4  1.3 223092 SN+      \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2288 Ss   bash
+   3396    2211 agent     0.0  0.0  2392 S+    \_ bash
+   3521    3396 agent     0.0  0.0  4124 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:38
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2580 Ss   bash
+   3446    2219 agent     0.3  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     1.3  1.3 223092 SN+      \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2288 Ss   bash
+   3396    2211 agent     0.0  0.0  2392 S+    \_ bash
+   3524    3396 agent     0.0  0.0  4084 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:39
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2580 Ss   bash
+   3446    2219 agent     0.3  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     1.2  1.3 223092 SN+      \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2288 Ss   bash
+   3396    2211 agent     0.0  0.0  2392 S+    \_ bash
+   3527    3396 agent     0.0  0.0  4120 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:40
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2580 Ss   bash
+   3446    2219 agent     0.3  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     1.3  1.5 248696 SN+      \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2288 Ss   bash
+   3396    2211 agent     0.0  0.0  2392 S+    \_ bash
+   3530    3396 agent     0.0  0.0  4040 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:41
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2580 Ss   bash
+   3446    2219 agent     0.3  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     1.3  1.5 248696 SN+      \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2288 Ss   bash
+   3396    2211 agent     0.0  0.0  2392 S+    \_ bash
+   3533    3396 agent     0.0  0.0  4208 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:42
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2580 Ss   bash
+   3446    2219 agent     0.3  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     1.2  1.5 248696 SN+      \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2288 Ss   bash
+   3396    2211 agent     0.0  0.0  2392 S+    \_ bash
+   3536    3396 agent     0.0  0.0  4156 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:43
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2580 Ss   bash
+   3446    2219 agent     0.3  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     1.3  1.6 274300 SN+      \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2288 Ss   bash
+   3396    2211 agent     0.0  0.0  2392 S+    \_ bash
+   3539    3396 agent     0.0  0.0  4108 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:44
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2580 Ss   bash
+   3446    2219 agent     0.3  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     1.3  1.6 274300 SN+      \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2288 Ss   bash
+   3396    2211 agent     0.0  0.0  2392 S+    \_ bash
+   3542    3396 agent     0.0  0.0  4132 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:45
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2580 Ss   bash
+   3446    2219 agent     0.3  0.0  2156 S+    \_ ./agent-leak-app
+   3447    3446 agent     1.3  1.6 274300 SN+      \_ ./agent-leak-app
+   2211       0 agent     0.0  0.0  2288 Ss   bash
+   3396    2211 agent     0.0  0.0  2392 S+    \_ bash
+   3545    3396 agent     0.0  0.0  4180 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:46
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2580 Ss+  bash
+   2211       0 agent     0.0  0.0  2288 Ss   bash
+   3396    2211 agent     0.0  0.0  2392 S+    \_ bash
+   3548    3396 agent     0.0  0.0  4156 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:47
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2580 Ss+  bash
+   2211       0 agent     0.0  0.0  2288 Ss   bash
+   3396    2211 agent     0.0  0.0  2392 S+    \_ bash
+   3551    3396 agent     0.0  0.0  4064 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:48
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2580 Ss+  bash
+   2211       0 agent     0.0  0.0  2288 Ss   bash
+   3396    2211 agent     0.0  0.0  2392 S+    \_ bash
+   3554    3396 agent     0.0  0.0  4092 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash
+2026-12-04 15:32:49
+    PID    PPID USER     %CPU %MEM   RSS STAT COMMAND
+   2219       0 agent     0.0  0.0  2580 Ss+  bash
+   2211       0 agent     0.0  0.0  2288 Ss   bash
+   3396    2211 agent     0.0  0.0  2392 S+    \_ bash
+   3557    3396 agent     0.0  0.0  4176 R+    |   \_ ps -eo pid,ppid,user,pcpu,pmem,rss,stat,args --forest
+   3397    2211 agent     0.0  0.0  1596 S+    \_ tee /workspace/evidence/environment/process-tree.txt
+      9       0 root      0.0  0.0   628 Ss   bash
+   2176       9 root      0.0  0.0   400 S     \_ su - agent
+   2177    2176 agent     0.0  0.0   700 S+        \_ -bash
+      1       0 root      0.0  0.0   632 Ss+  bash

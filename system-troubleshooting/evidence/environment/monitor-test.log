@@ -1,0 +1,759 @@
+Monitoring started: Fri Dec  4 15:37:46 KST 2026
+Mode: process
+========================================
+2026-12-04 15:37:46
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:37:47
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:37:48
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:37:49
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:37:50
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:37:51
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:37:52
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:37:53
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:37:54
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:37:55
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:37:56
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:37:57
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:37:58
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:37:59
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:38:00
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:38:01
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:38:02
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:38:03
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:38:04
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:38:05
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:38:06
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:38:07
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:38:08
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:38:09
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:38:10
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:38:11
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   3697    2219 31.2  0.0  2188 S+         00:00 agent-leak-app
+   3698    3697 23.8  0.1 18092 SN+        00:00 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3697 agent     20   0    2908   2188   1940 S   0.0   0.0   0:00.10 agent-l+
+   3698 agent     30  10   22688  18092   9548 S   0.0   0.1   0:00.05 agent-l+
+
+========================================
+2026-12-04 15:38:13
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   3697    2219  3.9  0.0  2188 S+         00:02 agent-leak-app
+   3698    3697  3.7  0.2 43696 SN+        00:02 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3697 agent     20   0    2908   2188   1940 S   0.0   0.0   0:00.10 agent-l+
+   3698 agent     30  10   48292  43696   9548 S   0.0   0.3   0:00.09 agent-l+
+
+========================================
+2026-12-04 15:38:15
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   3697    2219  2.1  0.0  2188 S+         00:04 agent-leak-app
+   3698    3697  1.9  0.2 43696 SN+        00:04 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3698 agent     30  10   73896  69300   9548 S   3.0   0.4   0:00.12 agent-l+
+   3697 agent     20   0    2908   2188   1940 S   0.0   0.0   0:00.10 agent-l+
+
+========================================
+2026-12-04 15:38:18
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   3697    2219  1.4  0.0  2188 S+         00:06 agent-leak-app
+   3698    3697  1.7  0.4 69300 SN+        00:06 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3697 agent     20   0    2908   2188   1940 S   0.0   0.0   0:00.10 agent-l+
+   3698 agent     30  10   73896  69300   9548 S   0.0   0.4   0:00.12 agent-l+
+
+========================================
+2026-12-04 15:38:20
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   3697    2219  1.0  0.0  2188 S+         00:09 agent-leak-app
+   3698    3697  1.7  0.5 94904 SN+        00:09 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3697 agent     20   0    2908   2188   1940 S   0.0   0.0   0:00.10 agent-l+
+   3698 agent     30  10   99500  94904   9548 S   0.0   0.6   0:00.16 agent-l+
+
+========================================
+2026-12-04 15:38:22
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   3697    2219  0.8  0.0  2188 S+         00:11 agent-leak-app
+   3698    3697  1.6  0.7 120508 SN+       00:11 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3697 agent     20   0    2908   2188   1940 S   0.0   0.0   0:00.10 agent-l+
+   3698 agent     30  10  125104 120508   9548 S   0.0   0.7   0:00.19 agent-l+
+
+========================================
+2026-12-04 15:38:24
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   3697    2219  0.7  0.0  2188 S+         00:13 agent-leak-app
+   3698    3697  1.4  0.7 120508 SN+       00:13 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3698 agent     30  10  150708 146112   9548 S   4.0   0.9   0:00.23 agent-l+
+   3697 agent     20   0    2908   2188   1940 S   0.0   0.0   0:00.10 agent-l+
+
+========================================
+2026-12-04 15:38:27
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   3697    2219  0.6  0.0  2188 S+         00:15 agent-leak-app
+   3698    3697  1.4  0.8 146112 SN+       00:15 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3697 agent     20   0    2908   2188   1940 S   0.0   0.0   0:00.10 agent-l+
+   3698 agent     30  10  150708 146112   9548 S   0.0   0.9   0:00.23 agent-l+
+
+========================================
+2026-12-04 15:38:29
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   3697    2219  0.5  0.0  2188 S+         00:18 agent-leak-app
+   3698    3697  1.4  1.0 171716 SN+       00:18 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3697 agent     20   0    2908   2188   1940 S   0.0   0.0   0:00.10 agent-l+
+   3698 agent     30  10  176312 171716   9548 S   0.0   1.0   0:00.26 agent-l+
+
+========================================
+2026-12-04 15:38:31
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   3697    2219  0.4  0.0  2188 S+         00:20 agent-leak-app
+   3698    3697  1.2  1.0 171716 SN+       00:20 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3697 agent     20   0    2908   2188   1940 S   0.0   0.0   0:00.10 agent-l+
+   3698 agent     30  10  201916 197320   9548 S   0.0   1.2   0:00.30 agent-l+
+
+========================================
+2026-12-04 15:38:33
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   3697    2219  0.4  0.0  2188 S+         00:22 agent-leak-app
+   3698    3697  1.3  1.2 197320 SN+       00:22 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3698 agent     30  10  227520 222924   9548 S   3.0   1.4   0:00.33 agent-l+
+   3697 agent     20   0    2908   2188   1940 S   0.0   0.0   0:00.10 agent-l+
+
+========================================
+2026-12-04 15:38:35
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   3697    2219  0.4  0.0  2188 S+         00:24 agent-leak-app
+   3698    3697  1.3  1.3 222924 SN+       00:24 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3697 agent     20   0    2908   2188   1940 S   0.0   0.0   0:00.10 agent-l+
+   3698 agent     30  10  227520 222924   9548 S   0.0   1.4   0:00.33 agent-l+
+
+========================================
+2026-12-04 15:38:38
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   3697    2219  0.3  0.0  2188 S+         00:27 agent-leak-app
+   3698    3697  1.3  1.5 248528 SN+       00:26 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3697 agent     20   0    2908   2188   1940 S   0.0   0.0   0:00.10 agent-l+
+   3698 agent     30  10  253124 248528   9548 S   0.0   1.5   0:00.37 agent-l+
+
+========================================
+2026-12-04 15:38:40
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   3697    2219  0.3  0.0  2188 S+         00:29 agent-leak-app
+   3698    3697  1.2  1.5 248528 SN+       00:29 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3698 agent     30  10  278728 274132   9548 S   4.0   1.7   0:00.41 agent-l+
+   3697 agent     20   0    2908   2188   1940 S   0.0   0.0   0:00.10 agent-l+
+
+========================================
+2026-12-04 15:38:42
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   3697    2219  0.3  0.0  2188 S+         00:31 agent-leak-app
+   3698    3697  1.3  1.6 274132 SN+       00:31 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   3697 agent     20   0    2908   2188   1940 S   0.0   0.0   0:00.10 agent-l+
+   3698 agent     30  10  278728 274132   9548 S   0.0   1.7   0:00.41 agent-l+
+
+========================================
+2026-12-04 15:38:44
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:38:45
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:38:46
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:38:47
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:38:48
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:38:49
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:38:50
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:38:51
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:38:52
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:38:53
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:38:54
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:38:55
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:38:56
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:38:57
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:38:58
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:00
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:01
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:02
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:03
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:04
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:05
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:06
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:07
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:08
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:09
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:10
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:11
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:12
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:13
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:14
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:15
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:16
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:17
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:18
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:19
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:20
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:21
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:22
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:23
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:24
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:25
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:26
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:27
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:28
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:29
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:30
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:31
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:32
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:33
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:34
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:35
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:36
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:37
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:38
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:39
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:40
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:41
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:42
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:43
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:44
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:45
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:46
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:47
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:48
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:49
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:50
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:51
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:52
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:53
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:54
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:55
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:56
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:57
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:58
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:39:59
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:00
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:01
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:02
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:03
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:04
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:05
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:06
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:07
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:08
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:09
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:10
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:11
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:12
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:13
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:14
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:15
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:16
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:17
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:18
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:19
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:20
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:21
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:22
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:23
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:24
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:25
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:26
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:27
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:28
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:29
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:30
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:31
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:32
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:33
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:34
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:35
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:36
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:37
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:38
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:39
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:40
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:41
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:42
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:43
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:44
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:45
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:46
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 15:40:47
+[INFO] Waiting for target process...
+

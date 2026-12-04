@@ -1,0 +1,33 @@
+Fri Dec  4 15:11:53 KST 2026
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.5 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+Linux 8b7c7342f6de 6.17.8-orbstack-00308-g8f9c941121b1 #1 SMP PREEMPT Thu Nov 20 09:34:02 UTC 2025 x86_64 x86_64 x86_64 GNU/Linux
+agent
+uid=1001(agent) gid=1001(agent) groups=1001(agent)
+AGENT_UPLOAD_DIR=/home/agent/agent/upload_files
+AGENT_PORT=15034
+CPU_MAX_OCCUPY=50
+MULTI_THREAD_ENABLE=true
+AGENT_KEY_PATH=/home/agent/agent/api_keys
+AGENT_HOME=/home/agent/agent
+MEMORY_LIMIT=256
+AGENT_LOG_DIR=/home/agent/agent/logs
+total 6352
+drwxrwxr-x 1 agent agent      76 Dec  4 15:01 .
+drwxr-x--- 1 agent agent      64 Dec  4 14:54 ..
+-rwxr-xr-x 1 agent agent 6502016 Dec  4 15:01 agent-leak-app
+drwxrwxr-x 1 agent agent      20 Dec  4 14:55 api_keys
+drwxrwxr-x 1 agent agent      26 Dec  4 15:02 logs
+drwxrwxr-x 1 agent agent       0 Dec  4 14:54 upload_files
+/home/agent/agent/agent-leak-app: ELF 64-bit LSB executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, for GNU/Linux 3.2.0, BuildID[sha1]=d3d060968c2b8c41aa17bbc6e127f0d462c98025, stripped
