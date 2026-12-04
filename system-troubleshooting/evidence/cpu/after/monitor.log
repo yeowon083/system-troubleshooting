@@ -1,0 +1,776 @@
+Monitoring started: Fri Dec  4 16:24:50 KST 2026
+Mode: process
+========================================
+2026-12-04 16:24:50
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 16:24:51
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 16:24:52
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 16:24:53
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 16:24:54
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 16:24:55
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 16:24:56
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 16:24:57
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 16:24:58
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 16:24:59
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 16:25:00
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 16:25:01
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 16:25:02
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 16:25:03
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 16:25:04
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 16:25:05
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 16:25:06
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 16:25:07
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 16:25:08
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 16:25:09
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 16:25:10
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 16:25:11
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 16:25:12
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 16:25:13
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 16:25:15
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 16:25:16
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 16:25:17
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 16:25:18
+[INFO] Waiting for target process...
+
+========================================
+2026-12-04 16:25:19
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  6.2  0.0  2196 S+         00:00 agent-leak-app
+   7551    7549  4.4  0.1 18344 SN+        00:00 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+   7551 agent     30  10   22700  18344   9808 S   0.0   0.1   0:00.04 agent-l+
+
+========================================
+2026-12-04 16:25:21
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  1.8  0.0  2196 S+         00:03 agent-leak-app
+   7551    7549  1.2  0.1 18344 SN+        00:03 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+   7551 agent     30  10  196792  44180   9808 S   0.0   0.3   0:00.09 agent-l+
+
+========================================
+2026-12-04 16:25:23
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  1.1  0.0  2196 S+         00:05 agent-leak-app
+   7551    7549  1.6  0.2 44180 SNl+       00:05 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7551 agent     30  10  222396  69784   9808 S   5.0   0.4   0:00.14 agent-l+
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+
+========================================
+2026-12-04 16:25:25
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.7  0.0  2196 S+         00:07 agent-leak-app
+   7551    7549  1.8  0.4 69784 SNl+       00:07 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+   7551 agent     30  10  222396  69784   9808 S   0.0   0.4   0:00.14 agent-l+
+
+========================================
+2026-12-04 16:25:27
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.6  0.0  2196 S+         00:09 agent-leak-app
+   7551    7549  1.8  0.5 95388 SNl+       00:09 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+   7551 agent     30  10  248000  95388   9808 S   0.0   0.6   0:00.18 agent-l+
+
+========================================
+2026-12-04 16:25:30
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.4  0.0  2196 S+         00:12 agent-leak-app
+   7551    7549  1.5  0.5 95388 SNl+       00:12 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7551 agent     30  10  273604 120992   9808 S   4.0   0.7   0:00.22 agent-l+
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+
+========================================
+2026-12-04 16:25:32
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.4  0.0  2196 S+         00:14 agent-leak-app
+   7551    7549  1.5  0.7 120992 SNl+      00:14 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7551 agent     30  10  299208 146596   9808 S   4.0   0.9   0:00.26 agent-l+
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+
+========================================
+2026-12-04 16:25:34
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.3  0.0  2196 S+         00:16 agent-leak-app
+   7551    7549  1.6  0.8 146596 SNl+      00:16 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+   7551 agent     30  10  299208 146596   9808 S   0.0   0.9   0:00.27 agent-l+
+
+========================================
+2026-12-04 16:25:36
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.3  0.0  2196 S+         00:18 agent-leak-app
+   7551    7549  1.6  1.0 172200 SNl+      00:18 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+   7551 agent     30  10  324812 172200   9808 S   0.0   1.0   0:00.32 agent-l+
+
+========================================
+2026-12-04 16:25:39
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.2  0.0  2196 S+         00:20 agent-leak-app
+   7551    7549  1.5  1.0 172200 SNl+      00:20 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7551 agent     30  10  350416 197804   9808 S   4.0   1.2   0:00.36 agent-l+
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+
+========================================
+2026-12-04 16:25:41
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.2  0.0  2196 S+         00:23 agent-leak-app
+   7551    7549  1.5  1.2 197804 SNl+      00:23 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+   7551 agent     30  10  350416 197804   9808 S   0.0   1.2   0:00.36 agent-l+
+
+========================================
+2026-12-04 16:25:43
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.2  0.0  2196 S+         00:25 agent-leak-app
+   7551    7549  1.5  1.3 223408 SNl+      00:25 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+   7551 agent     30  10  376020 223408   9808 S   0.0   1.4   0:00.40 agent-l+
+
+========================================
+2026-12-04 16:25:45
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.2  0.0  2196 S+         00:27 agent-leak-app
+   7551    7549  1.4  1.3 223408 SNl+      00:27 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7551 agent     30  10  401624 249012   9808 S   1.0   1.5   0:00.45 agent-l+
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+
+========================================
+2026-12-04 16:25:47
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.2  0.0  2196 S+         00:29 agent-leak-app
+   7551    7549  1.5  1.5 249012 SNl+      00:29 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7551 agent     30  10  427228 274616   9808 S   4.0   1.7   0:00.49 agent-l+
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+
+========================================
+2026-12-04 16:25:50
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.1  0.0  2196 S+         00:32 agent-leak-app
+   7551    7549  1.5  1.6 274616 SNl+      00:32 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+   7551 agent     30  10  427228 271300   6492 S   0.0   1.7   0:00.50 agent-l+
+
+========================================
+2026-12-04 16:25:52
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.1  0.0  2196 S+         00:34 agent-leak-app
+   7551    7549  1.4  1.8 298160 SNl+      00:34 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+   7551 agent     30  10  452832 298224   7812 S   0.0   1.8   0:00.52 agent-l+
+
+========================================
+2026-12-04 16:25:54
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.1  0.0  2196 S+         00:36 agent-leak-app
+   7551    7549  1.4  1.8 298224 SNl+      00:36 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7551 agent     30  10  478436 323828   7812 S   3.0   2.0   0:00.55 agent-l+
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+
+========================================
+2026-12-04 16:25:56
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.1  0.0  2196 S+         00:38 agent-leak-app
+   7551    7549  1.4  1.9 323828 SNl+      00:38 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7551 agent     30  10  504040 349432   7812 S   4.0   2.1   0:00.59 agent-l+
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+
+========================================
+2026-12-04 16:25:59
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.1  0.0  2196 S+         00:40 agent-leak-app
+   7551    7549  1.4  2.1 349432 SNl+      00:40 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+   7551 agent     30  10  504040 349432   7812 S   0.0   2.1   0:00.59 agent-l+
+
+========================================
+2026-12-04 16:26:01
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.1  0.0  2196 S+         00:43 agent-leak-app
+   7551    7549  1.4  2.2 375036 SNl+      00:43 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7551 agent     30  10  529644 375036   7812 S   1.0   2.3   0:00.64 agent-l+
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+
+========================================
+2026-12-04 16:26:03
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.1  0.0  2196 S+         00:45 agent-leak-app
+   7551    7549  1.4  2.2 375036 SNl+      00:45 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7551 agent     30  10  555248 400640   7812 S   4.0   2.4   0:00.68 agent-l+
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+
+========================================
+2026-12-04 16:26:05
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.1  0.0  2196 S+         00:47 agent-leak-app
+   7551    7549  1.4  2.4 400640 SNl+      00:47 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+   7551 agent     30  10  555248 400640   7812 S   0.0   2.4   0:00.69 agent-l+
+
+========================================
+2026-12-04 16:26:07
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.1  0.0  2196 S+         00:49 agent-leak-app
+   7551    7549  1.4  2.5 426244 SNl+      00:49 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+   7551 agent     30  10  580852 426244   7812 S   0.0   2.6   0:00.73 agent-l+
+
+========================================
+2026-12-04 16:26:10
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.1  0.0  2196 S+         00:52 agent-leak-app
+   7551    7549  1.4  2.7 451848 SNl+      00:52 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7551 agent     30  10  606456 451848   7812 S   1.0   2.7   0:00.78 agent-l+
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+
+========================================
+2026-12-04 16:26:12
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.1  0.0  2196 S+         00:54 agent-leak-app
+   7551    7549  1.4  2.7 451848 SNl+      00:54 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7551 agent     30  10  632060 477452   7812 S   4.0   2.9   0:00.82 agent-l+
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+
+========================================
+2026-12-04 16:26:14
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.1  0.0  2196 S+         00:56 agent-leak-app
+   7551    7549  1.4  2.9 477452 SNl+      00:56 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+   7551 agent     30  10  632060 477452   7812 S   0.0   2.9   0:00.83 agent-l+
+
+========================================
+2026-12-04 16:26:16
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.1  0.0  2196 S+         00:58 agent-leak-app
+   7551    7549  1.4  3.0 503056 SNl+      00:58 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7551 agent     30  10  657664 503056   7812 S   1.0   3.1   0:00.88 agent-l+
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+
+========================================
+2026-12-04 16:26:19
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2196 S+         01:00 agent-leak-app
+   7551    7549  1.4  3.0 503056 SNl+      01:00 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7551 agent     30  10  683268 528660   7812 S   3.0   3.2   0:00.91 agent-l+
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+
+========================================
+2026-12-04 16:26:21
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2196 S+         01:03 agent-leak-app
+   7551    7549  1.4  3.2 528660 SNl+      01:03 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7551 agent     30  10  171188  16652   7884 S   5.0   0.1   0:00.97 agent-l+
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+
+========================================
+2026-12-04 16:26:23
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2196 S+         01:05 agent-leak-app
+   7551    7549  1.4  0.1 16652 SNl+       01:05 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7551 agent     30  10  171188  16652   7884 S   1.0   0.1   0:00.98 agent-l+
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+
+========================================
+2026-12-04 16:26:25
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2196 S+         01:07 agent-leak-app
+   7551    7549  1.4  0.1 16652 SNl+       01:07 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+   7551 agent     30  10  171188  16652   7884 S   0.0   0.1   0:00.98 agent-l+
+
+========================================
+2026-12-04 16:26:27
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2196 S+         01:09 agent-leak-app
+   7551    7549  1.4  0.2 42244 SNl+       01:09 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+   7551 agent     30  10  171188  42244   7884 S   0.0   0.3   0:00.98 agent-l+
+
+========================================
+2026-12-04 16:26:30
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2196 S+         01:12 agent-leak-app
+   7551    7549  1.3  0.2 42244 SNl+       01:12 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7551 agent     30  10  171188  67844   7884 S   1.0   0.4   0:01.00 agent-l+
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+
+========================================
+2026-12-04 16:26:32
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2196 S+         01:14 agent-leak-app
+   7551    7549  1.3  0.4 67844 SNl+       01:14 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7551 agent     30  10  236724  93460   7884 S   2.0   0.6   0:01.02 agent-l+
+   7549 agent     20   0    2908   2196   1932 S   0.0   0.0   0:00.06 agent-l+
+
+========================================
+2026-12-04 16:26:34
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2196 S+         01:16 agent-leak-app
+   7551    7549  1.3  0.5 93460 SNl+       01:16 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7549 agent     20   0    2908   2092   1828 S   0.0   0.0   0:00.06 agent-l+
+   7551 agent     30  10  236724  89880   4304 S   0.0   0.5   0:01.02 agent-l+
+
+========================================
+2026-12-04 16:26:36
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2092 S+         01:18 agent-leak-app
+   7551    7549  1.3  0.7 115584 SNl+      01:18 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7549 agent     20   0    2908   2092   1828 S   0.0   0.0   0:00.06 agent-l+
+   7551 agent     30  10  236724 115584   4420 S   0.0   0.7   0:01.03 agent-l+
+
+========================================
+2026-12-04 16:26:39
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2092 S+         01:20 agent-leak-app
+   7551    7549  1.2  0.7 115584 SNl+      01:20 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7551 agent     30  10  302260 141200   4420 S   5.0   0.9   0:01.08 agent-l+
+   7549 agent     20   0    2908   2092   1828 S   0.0   0.0   0:00.06 agent-l+
+
+========================================
+2026-12-04 16:26:41
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2092 S+         01:23 agent-leak-app
+   7551    7549  1.2  0.8 141200 SNl+      01:23 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7551 agent     30  10  302260 141200   4420 S   1.0   0.9   0:01.09 agent-l+
+   7549 agent     20   0    2908   2092   1828 S   0.0   0.0   0:00.06 agent-l+
+
+========================================
+2026-12-04 16:26:43
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2092 S+         01:25 agent-leak-app
+   7551    7549  1.3  1.0 166788 SNl+      01:25 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7549 agent     20   0    2908   2092   1828 S   0.0   0.0   0:00.06 agent-l+
+   7551 agent     30  10  302260 166788   4420 S   0.0   1.0   0:01.13 agent-l+
+
+========================================
+2026-12-04 16:26:45
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2092 S+         01:27 agent-leak-app
+   7551    7549  1.3  1.1 192404 SNl+      01:27 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7549 agent     20   0    2908   2092   1828 S   0.0   0.0   0:00.06 agent-l+
+   7551 agent     30  10  367796 192404   4420 S   0.0   1.2   0:01.17 agent-l+
+
+========================================
+2026-12-04 16:26:47
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2092 S+         01:29 agent-leak-app
+   7551    7549  1.3  1.1 192404 SNl+      01:29 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7551 agent     30  10  367796 217992   4420 S   5.0   1.3   0:01.22 agent-l+
+   7549 agent     20   0    2908   2092   1828 S   0.0   0.0   0:00.06 agent-l+
+
+========================================
+2026-12-04 16:26:50
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2092 S+         01:32 agent-leak-app
+   7551    7549  1.3  1.3 217992 SNl+      01:32 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7549 agent     20   0    2908   2092   1828 S   0.0   0.0   0:00.06 agent-l+
+   7551 agent     30  10  367796 217992   4420 S   0.0   1.3   0:01.22 agent-l+
+
+========================================
+2026-12-04 16:26:52
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2092 S+         01:34 agent-leak-app
+   7551    7549  1.3  1.4 243608 SNl+      01:34 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7549 agent     20   0    2908   2092   1828 S   0.0   0.0   0:00.06 agent-l+
+   7551 agent     30  10  433332 243608   4420 S   0.0   1.5   0:01.26 agent-l+
+
+========================================
+2026-12-04 16:26:54
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2092 S+         01:36 agent-leak-app
+   7551    7549  1.3  1.4 243608 SNl+      01:36 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7549 agent     20   0    2908   2092   1828 S   0.0   0.0   0:00.06 agent-l+
+   7551 agent     30  10  433332 269196   4420 S   0.0   1.6   0:01.31 agent-l+
+
+========================================
+2026-12-04 16:26:56
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2092 S+         01:38 agent-leak-app
+   7551    7549  1.3  1.6 269196 SNl+      01:38 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7551 agent     30  10  498868 294812   4420 S   4.0   1.8   0:01.35 agent-l+
+   7549 agent     20   0    2908   2092   1828 S   0.0   0.0   0:00.06 agent-l+
+
+========================================
+2026-12-04 16:26:59
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2092 S+         01:40 agent-leak-app
+   7551    7549  1.3  1.7 294812 SNl+      01:40 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7549 agent     20   0    2908   2092   1828 S   0.0   0.0   0:00.06 agent-l+
+   7551 agent     30  10  498868 294812   4420 S   0.0   1.8   0:01.35 agent-l+
+
+========================================
+2026-12-04 16:27:01
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2092 S+         01:43 agent-leak-app
+   7551    7549  1.3  1.9 320400 SNl+      01:43 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7549 agent     20   0    2908   2092   1828 S   0.0   0.0   0:00.06 agent-l+
+   7551 agent     30  10  498868 320400   4420 S   0.0   1.9   0:01.40 agent-l+
+
+========================================
+2026-12-04 16:27:03
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2092 S+         01:45 agent-leak-app
+   7551    7549  1.3  1.9 320400 SNl+      01:45 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7551 agent     30  10  564404 346016   4420 S   4.0   2.1   0:01.44 agent-l+
+   7549 agent     20   0    2908   2092   1828 S   0.0   0.0   0:00.06 agent-l+
+
+========================================
+2026-12-04 16:27:05
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2092 S+         01:47 agent-leak-app
+   7551    7549  1.3  2.1 346016 SNl+      01:47 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7549 agent     20   0    2908   2092   1828 S   0.0   0.0   0:00.06 agent-l+
+   7551 agent     30  10  564404 346016   4420 S   0.0   2.1   0:01.44 agent-l+
+
+========================================
+2026-12-04 16:27:07
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2092 S+         01:49 agent-leak-app
+   7551    7549  1.3  2.2 371604 SNl+      01:49 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7549 agent     20   0    2908   2092   1828 S   0.0   0.0   0:00.06 agent-l+
+   7551 agent     30  10  564404 371604   4420 S   0.0   2.3   0:01.49 agent-l+
+
+========================================
+2026-12-04 16:27:10
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2092 S+         01:52 agent-leak-app
+   7551    7549  1.3  2.4 397220 SNl+      01:52 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7551 agent     30  10  629940 397220   4420 S   1.0   2.4   0:01.54 agent-l+
+   7549 agent     20   0    2908   2092   1828 S   0.0   0.0   0:00.06 agent-l+
+
+========================================
+2026-12-04 16:27:12
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2092 S+         01:54 agent-leak-app
+   7551    7549  1.3  2.4 397220 SNl+      01:54 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7551 agent     30  10  629940 422808   4420 S   3.0   2.6   0:01.57 agent-l+
+   7549 agent     20   0    2908   2092   1828 S   0.0   0.0   0:00.06 agent-l+
+
+========================================
+2026-12-04 16:27:14
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2092 S+         01:56 agent-leak-app
+   7551    7549  1.3  2.5 422808 SNl+      01:56 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7549 agent     20   0    2908   2092   1828 S   0.0   0.0   0:00.06 agent-l+
+   7551 agent     30  10  629940 422808   4420 S   0.0   2.6   0:01.58 agent-l+
+
+========================================
+2026-12-04 16:27:16
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2092 S+         01:58 agent-leak-app
+   7551    7549  1.3  2.7 448424 SNl+      01:58 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7549 agent     20   0    2908   2092   1828 S   0.0   0.0   0:00.06 agent-l+
+   7551 agent     30  10  695476 448424   4420 S   0.0   2.7   0:01.63 agent-l+
+
+========================================
+2026-12-04 16:27:19
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2092 S+         02:01 agent-leak-app
+   7551    7549  1.3  2.7 448424 SNl+      02:00 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7551 agent     30  10  695476 474012   4420 S   1.0   2.9   0:01.68 agent-l+
+   7549 agent     20   0    2908   2092   1828 S   0.0   0.0   0:00.06 agent-l+
+
+========================================
+2026-12-04 16:27:21
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2016 S+         02:03 agent-leak-app
+   7551    7549  1.3  2.8 472504 SNl+      02:03 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7551 agent     30  10  761012 499596   4388 S   1.0   3.0   0:01.69 agent-l+
+   7549 agent     20   0    2908   2016   1752 S   0.0   0.0   0:00.06 agent-l+
+
+========================================
+2026-12-04 16:27:23
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2016 S+         02:05 agent-leak-app
+   7551    7549  1.3  3.0 499596 SNl+      02:05 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7549 agent     20   0    2908   2016   1752 S   0.0   0.0   0:00.06 agent-l+
+   7551 agent     30  10  761012 499596   4388 S   0.0   3.0   0:01.69 agent-l+
+
+========================================
+2026-12-04 16:27:25
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2016 S+         02:07 agent-leak-app
+   7551    7549  1.3  3.1 525184 SNl+      02:07 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7551 agent     30  10  761012 525184   4388 S   1.0   3.2   0:01.71 agent-l+
+   7549 agent     20   0    2908   2016   1752 S   0.0   0.0   0:00.06 agent-l+
+
+========================================
+2026-12-04 16:27:27
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2016 S+         02:09 agent-leak-app
+   7551    7549  1.3  3.1 525184 SNl+      02:09 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   7551 agent     30  10  171188  64952   4992 S   5.0   0.4   0:01.76 agent-l+
+   7549 agent     20   0    2908   2016   1752 S   0.0   0.0   0:00.06 agent-l+
+
+========================================
+2026-12-04 16:27:30
+=== Process Status ===
+    PID    PPID %CPU %MEM   RSS STAT     ELAPSED COMMAND
+   7549    2219  0.0  0.0  2016 S+         02:12 agent-leak-app
+   7551    7549  1.3  0.3 65012 SNl+       02:12 agent-leak-app
+=== Interval CPU Usage ===
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+
+========================================
+2026-12-04 16:27:32
+[INFO] Target processes exited
+

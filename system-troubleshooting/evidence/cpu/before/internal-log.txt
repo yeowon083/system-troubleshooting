@@ -1,0 +1,1 @@
+/home/agent/agent/logs/agent_app.log:460:2026-12-04 16:18:34,078 [CRITICAL] [CpuWorker] CPU Threshold Violated! (50.3%).
