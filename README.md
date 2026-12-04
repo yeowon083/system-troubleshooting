@@ -350,6 +350,8 @@ export MULTI_THREAD_ENABLE=false
 
 - [실행 환경 및 관제 기능 검증](system-troubleshooting/evidence/environment/)
 - [CPU 초기 탐색 실험](system-troubleshooting/evidence/cpu/trial-10/)
+- [OOM 내부 로그 추가 검증](system-troubleshooting/evidence/oom/before/internal-log.txt)
+- [CPU pidstat 추가 검증](system-troubleshooting/evidence/cpu/retest-100/)
 
 ## 10. Limitations
 
@@ -360,6 +362,7 @@ export MULTI_THREAD_ENABLE=false
 - 애플리케이션 작업 스레드 이름과 실제 OS TID의 정확한 대응 관계는 확인하지 못하였습니다.
 - 환경변수 변경은 근본적인 소스 코드 수정이 아닌 우회 해결 방법입니다.
 - 제한된 실험 시간 동안 안정성을 검증하였으며, 모든 실행 환경에서의 안정성을 보장하지는 않습니다.
+- pidstat을 활용한 추가 실험에서도 실제 OS 수준의 CPU 과점유는 확인되지 않았으나, 내부 CPU 임계치 위반 장애의 재현성을 검증하였습니다.
 
 ## 11. Conclusion
 

@@ -255,6 +255,59 @@ After 실험에서는 Thread-A, Thread-B, Thread-C 작업이 일정량의 연산
 - [After 종료 코드](../evidence/cpu/after/exit-code.txt)
 - [After 수동 종료 기록](../evidence/cpu/after/termination.txt)
 
+### 추가 검증: pidstat 기반 CPU 사용량 측정
+
+기존 관제 방식에서 짧은 CPU Spike가 누락되었을 가능성을 검토하기 위해 sysstat 패키지의 pidstat을 활용한 추가 실험을 진행하였다.
+
+#### 측정 방법
+
+```bash
+pidstat -u -t -C agent-leak-app 1
+```
+
+#### 실험 환경
+
+- MEMORY_LIMIT: 512MB
+- CPU_MAX_OCCUPY: 100%
+- MULTI_THREAD_ENABLE: false
+- Launcher PID: 12128
+- Worker PID: 12130
+
+#### 실험 결과
+
+| 측정 항목 | 결과 |
+|---|---:|
+| 애플리케이션 내부 최대 CPU 부하 | 54.11% |
+| pidstat Worker 최대 CPU 사용률 | 5.0% |
+| monitor.sh Worker 최대 구간 CPU 사용률 | 3.0% |
+| 장애 발생까지의 시간 | 30.19초 |
+| 종료 코드 | 143 |
+
+```text
+2026-12-04 17:17:23,363 [INFO] [CpuWorker] Current Load: 54.11%
+
+2026-12-04 17:17:23,465 [CRITICAL] [CpuWorker] CPU Threshold Violated! (54.110000000000014%).
+```
+
+기존 Before 실험에서는 내부 CPU 부하가 50.3%에 도달하였을 때 프로세스가 종료되었으며, 추가 실험에서도 54.11%에 도달하였을 때 동일한 임계치 위반 및 종료 현상이 발생하였다.
+
+두 실험에서 모두 종료 코드 143을 확인하였으며, 이를 통해 CPU 임계치 위반 장애의 재현성을 검증하였다.
+
+그러나 pidstat을 통해 측정한 실제 Worker의 최대 구간 CPU 사용률은 5.0%였으며, 명시적인 WATCHDOG 및 SIGTERM 로그도 추가로 확인되지 않았다.
+
+따라서 애플리케이션 내부 CPU 부하와 실제 운영체제 CPU 사용률은 구분하여 해석하였으며, OS 수준의 CPU 과점유 및 종료 시그널의 발생 주체는 확정하지 않았다.
+
+1초 단위의 측정 간격보다 짧은 CPU Spike가 누락되었을 가능성도 존재한다.
+
+#### 추가 증거자료
+
+- [추가 실험 환경](../evidence/cpu/retest-100/config.txt)
+- [애플리케이션 로그](../evidence/cpu/retest-100/app.log)
+- [시스템 관제 로그](../evidence/cpu/retest-100/monitor.log)
+- [pidstat 측정 로그](../evidence/cpu/retest-100/pidstat.log)
+- [종료 코드](../evidence/cpu/retest-100/exit-code.txt)
+- [내부 로그](../evidence/cpu/retest-100/internal-log.txt)
+
 ## 5. Conclusion
 
 CPU_MAX_OCCUPY가 100으로 설정된 환경에서 애플리케이션 내부 CPU 부하가 지속적으로 증가하였으며, 50.3%에 도달하자 임계치 위반과 함께 프로세스가 종료되었다.

@@ -86,6 +86,26 @@ MemoryGuard의 로그와 종료 코드를 종합하여 애플리케이션 내부
 - [Before 애플리케이션 로그](../evidence/oom/before/app.log)
 - [Before 종료 코드](../evidence/oom/before/exit-code.txt)
 
+### 추가 검증: 메모리 장애 재현성 확인
+
+애플리케이션 내부 로그(agent_app.log)를 추가로 분석한 결과, MEMORY_LIMIT가 256MB인 환경에서 총 9회의 메모리 임계치 위반 및 자체 종료 기록을 확인하였다.
+
+모든 해당 실행에서 내부 메모리 사용량이 275MB에 도달하였을 때 MemoryGuard가 임계치 위반을 감지하였다.
+
+정식 Before 실험에 해당하는 내부 로그는 다음과 같다.
+
+```text
+2026-12-04 15:53:54,825 [CRITICAL] [MemoryGuard] Memory limit exceeded (275MB >= 256MB) / (Recommend Over 256MB)
+
+2026-12-04 15:53:54,825 [CRITICAL] [MemoryGuard] Self-terminating process 4858 to prevent system instability.
+```
+
+이를 통해 동일한 설정에서 메모리 관련 장애가 반복적으로 발생하였으며, 애플리케이션 내부 보호 정책에 의한 자체 종료가 시도되었음을 확인하였다.
+
+단, Linux 커널의 OOM Killer에 의한 종료 여부는 확인하지 못하였다.
+
+- [OOM 내부 로그 추가 검증](../evidence/oom/before/internal-log.txt)
+
 ## 3. Root Cause Analysis
 
 ### 3.1. 메모리 누수 및 Heap 증가

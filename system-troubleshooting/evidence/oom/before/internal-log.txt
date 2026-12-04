@@ -1,0 +1,18 @@
+14:2026-12-04 15:02:48,778 [CRITICAL] [MemoryGuard] Memory limit exceeded (275MB >= 256MB) / (Recommend Over 256MB)
+15:2026-12-04 15:02:48,778 [CRITICAL] [MemoryGuard] Self-terminating process 2198 to prevent system instability.
+29:2026-12-04 15:21:52,750 [CRITICAL] [MemoryGuard] Memory limit exceeded (275MB >= 256MB) / (Recommend Over 256MB)
+30:2026-12-04 15:21:52,750 [CRITICAL] [MemoryGuard] Self-terminating process 2229 to prevent system instability.
+44:2026-12-04 15:25:02,732 [CRITICAL] [MemoryGuard] Memory limit exceeded (275MB >= 256MB) / (Recommend Over 256MB)
+45:2026-12-04 15:25:02,732 [CRITICAL] [MemoryGuard] Self-terminating process 2380 to prevent system instability.
+59:2026-12-04 15:29:38,300 [CRITICAL] [MemoryGuard] Memory limit exceeded (275MB >= 256MB) / (Recommend Over 256MB)
+60:2026-12-04 15:29:38,300 [CRITICAL] [MemoryGuard] Self-terminating process 2922 to prevent system instability.
+74:2026-12-04 15:31:14,457 [CRITICAL] [MemoryGuard] Memory limit exceeded (275MB >= 256MB) / (Recommend Over 256MB)
+75:2026-12-04 15:31:14,457 [CRITICAL] [MemoryGuard] Self-terminating process 3209 to prevent system instability.
+89:2026-12-04 15:32:45,960 [CRITICAL] [MemoryGuard] Memory limit exceeded (275MB >= 256MB) / (Recommend Over 256MB)
+90:2026-12-04 15:32:45,960 [CRITICAL] [MemoryGuard] Self-terminating process 3447 to prevent system instability.
+104:2026-12-04 15:38:43,958 [CRITICAL] [MemoryGuard] Memory limit exceeded (275MB >= 256MB) / (Recommend Over 256MB)
+105:2026-12-04 15:38:43,959 [CRITICAL] [MemoryGuard] Self-terminating process 3698 to prevent system instability.
+119:2026-12-04 15:44:10,906 [CRITICAL] [MemoryGuard] Memory limit exceeded (275MB >= 256MB) / (Recommend Over 256MB)
+120:2026-12-04 15:44:10,907 [CRITICAL] [MemoryGuard] Self-terminating process 4571 to prevent system instability.
+134:2026-12-04 15:53:54,825 [CRITICAL] [MemoryGuard] Memory limit exceeded (275MB >= 256MB) / (Recommend Over 256MB)
+135:2026-12-04 15:53:54,825 [CRITICAL] [MemoryGuard] Self-terminating process 4858 to prevent system instability.

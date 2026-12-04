@@ -1,0 +1,41 @@
+>>> Starting Agent Boot Sequence...
+[1/6] Checking User Account               [OK]
+   ... Running as service user 'agent' (uid=1001)
+[2/6] Verifying Environment Variables     [OK]
+   ... All required Envs correct
+[3/6] Checking Required Files             [OK]
+   ... Verified 'secret.key' with correct key string.
+[4/6] Checking Port Availability          [OK]
+   ... Port 15034 is available.
+[5/6] Verifying Log Permission            [OK]
+   ... Log directory is writable: /home/agent/agent/logs
+[6/6] Verifying Mission Environment       [OK]
+   ... MEMORY_LIMIT=512MB, CPU_MAX_OCCUPY=100%, MULTI_THREAD_ENABLE=False
+------------------------------------------------------------
+All Boot Checks Passed!
+Agent READY
+2026-12-04 17:16:53,274 [INFO] [SafetyGuard] Process priority lowered (nice=10).
+2026-12-04 17:16:53,275 [INFO] Agent listening at port 15034
+
+==================================================
+ [ Agent Initiate ] Resource Check 
+==================================================
+ [ MEMORY ] Limit: 512MB 		[ OK ]
+ [ CPU    ] Limit: 100%  		[ WARNING: Recommend Under 50% ]
+ [ THREAD ] Concurrency: False 		[ OK ]
+--------------------------------------------------
+ >>> SYSTEM STATUS: STABLE. STARTING WORKLOAD MONITORING...
+==================================================
+
+2026-12-04 17:16:55,286 [INFO] [CpuWorker] Started. Maximum CPU Limit: 100%
+2026-12-04 17:16:55,286 [INFO] [CpuWorker] Current Load: 5.00%
+2026-12-04 17:16:58,404 [INFO] [CpuWorker] Current Load: 12.87%
+2026-12-04 17:17:01,521 [INFO] [CpuWorker] Current Load: 21.95%
+2026-12-04 17:17:04,643 [INFO] [CpuWorker] Current Load: 26.84%
+2026-12-04 17:17:07,764 [INFO] [CpuWorker] Current Load: 33.51%
+2026-12-04 17:17:10,884 [INFO] [CpuWorker] Current Load: 34.62%
+2026-12-04 17:17:14,004 [INFO] [CpuWorker] Current Load: 34.94%
+2026-12-04 17:17:17,123 [INFO] [CpuWorker] Current Load: 41.32%
+2026-12-04 17:17:20,243 [INFO] [CpuWorker] Current Load: 46.80%
+2026-12-04 17:17:23,363 [INFO] [CpuWorker] Current Load: 54.11%
+2026-12-04 17:17:23,465 [CRITICAL] [CpuWorker] CPU Threshold Violated! (54.110000000000014%).

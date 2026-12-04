@@ -1,0 +1,2 @@
+460:2026-12-04 16:18:34,078 [CRITICAL] [CpuWorker] CPU Threshold Violated! (50.3%).
+894:2026-12-04 17:17:23,465 [CRITICAL] [CpuWorker] CPU Threshold Violated! (54.110000000000014%).
